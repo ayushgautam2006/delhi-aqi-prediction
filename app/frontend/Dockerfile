@@ -22,11 +22,13 @@ ENV API_URL=http://localhost:8000
 
 # Standalone output: only the files needed to serve the app
 COPY --from=builder /app/.next/standalone ./
-COPY --from=builder /app/.next/static     ./.next/static
-COPY --from=builder /app/public           ./public
+COPY --from=builder /app/.next/static ./.next/static
+
+# Optional: public may not exist in some apps
+RUN mkdir -p ./public
 
 # model_config.json is read server-side by loadModelConfig() at startup
-COPY --from=builder /app/model            ./model
+COPY --from=builder /app/model ./model
 
 EXPOSE 3000
 ENV PORT=3000
