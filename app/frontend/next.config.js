@@ -1,10 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  output: 'standalone', // produces a lean self-contained build for Docker
-  experimental: {
-    serverComponentsExternalPackages: ['onnxruntime-node'],
-  },
+  output: 'standalone', // lean Docker image — only ships files needed at runtime
 };
 
 module.exports = nextConfig;
