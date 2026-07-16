@@ -1,0 +1,39 @@
+# docker-compose.yml — run the full app stack locally
+#
+#   docker compose up --build    ← first run / after code changes
+#   docker compose up            ← subsequent runs
+#   docker compose down          ← stop
+#
+# Frontend → http://localhost:3000
+# Backend  → http://localhost:8000  (API docs at /docs)
+
+services:
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      # Server-side only — browsers call relative /api/predict, never this URL directly
+      - API_URL=http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped

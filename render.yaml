@@ -1,0 +1,40 @@
+# render.yaml — Render reads this from the repo root
+#
+# DEPLOY STEPS:
+# 1. Push this repo to GitHub
+# 2. Render dashboard → New → Blueprint → connect repo
+# 3. Both services are created automatically
+# 4. After backend deploys, copy its URL:
+#      https://aqi-backend-xxxx.onrender.com
+# 5. Render → aqi-frontend → Environment → set:
+#      API_URL = https://aqi-backend-xxxx.onrender.com
+# 6. Manual redeploy frontend → live!
+
+services:
+
+  - type: web
+    name: aqi-backend
+    runtime: docker
+    dockerfilePath: ./app/backend/Dockerfile
+    dockerContext: ./app/backend
+    plan: free
+    region: singapore
+    branch: main
+    healthCheckPath: /
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+
+  - type: web
+    name: aqi-frontend
+    runtime: docker
+    dockerfilePath: ./app/frontend/Dockerfile
+    dockerContext: ./app/frontend
+    plan: free
+    region: singapore
+    branch: main
+    envVars:
+      - key: API_URL
+        value: https://aqi-backend-xxxx.onrender.com   # ← replace after backend deploys
+      - key: NODE_ENV
+        value: production

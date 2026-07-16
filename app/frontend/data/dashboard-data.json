@@ -1,0 +1,2299 @@
+{
+  "meta": {
+    "generated": "sample",
+    "note": "Model comparison numbers are the user's real chronological-split results. Daily series and feature importances are synthetic placeholders - see README to export the real values from the notebook.",
+    "train_period": [
+      "2025-01-01",
+      "2025-10-19"
+    ],
+    "test_period": [
+      "2025-10-20",
+      "2025-12-31"
+    ],
+    "best_model": "Gradient Boosting"
+  },
+  "modelResults": [
+    {
+      "model": "Gradient Boosting",
+      "mae": 5.396359,
+      "rmse": 6.654522,
+      "r2": 0.813036
+    },
+    {
+      "model": "XGBoost",
+      "mae": 9.126911,
+      "rmse": 12.741993,
+      "r2": 0.314513
+    },
+    {
+      "model": "Random Forest",
+      "mae": 11.749885,
+      "rmse": 13.191805,
+      "r2": 0.265261
+    },
+    {
+      "model": "Lasso",
+      "mae": 27.467706,
+      "rmse": 28.923964,
+      "r2": -2.532157
+    },
+    {
+      "model": "Ridge",
+      "mae": 31.669972,
+      "rmse": 33.578524,
+      "r2": -3.760446
+    },
+    {
+      "model": "Linear Regression",
+      "mae": 55.694639,
+      "rmse": 59.250726,
+      "r2": -13.822169
+    }
+  ],
+  "dailySeries": [
+    {
+      "date": "2025-01-01",
+      "aqi_actual": 434.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-02",
+      "aqi_actual": 434.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-03",
+      "aqi_actual": 435.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-04",
+      "aqi_actual": 442.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-05",
+      "aqi_actual": 439.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-06",
+      "aqi_actual": 427.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-07",
+      "aqi_actual": 436.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-08",
+      "aqi_actual": 435.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-09",
+      "aqi_actual": 436.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-10",
+      "aqi_actual": 438.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-11",
+      "aqi_actual": 441.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-12",
+      "aqi_actual": 449.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-13",
+      "aqi_actual": 449.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-14",
+      "aqi_actual": 445.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-15",
+      "aqi_actual": 436.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-16",
+      "aqi_actual": 430.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-17",
+      "aqi_actual": 437.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-18",
+      "aqi_actual": 449.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-19",
+      "aqi_actual": 444.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-20",
+      "aqi_actual": 441.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-21",
+      "aqi_actual": 444.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-22",
+      "aqi_actual": 430.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-23",
+      "aqi_actual": 432.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-24",
+      "aqi_actual": 440.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-25",
+      "aqi_actual": 446.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-26",
+      "aqi_actual": 440.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-27",
+      "aqi_actual": 442.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-28",
+      "aqi_actual": 441.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-29",
+      "aqi_actual": 445.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-30",
+      "aqi_actual": 432.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-01-31",
+      "aqi_actual": 439.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-01",
+      "aqi_actual": 426.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-02",
+      "aqi_actual": 411.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-03",
+      "aqi_actual": 419.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-04",
+      "aqi_actual": 421.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-05",
+      "aqi_actual": 435.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-06",
+      "aqi_actual": 439.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-07",
+      "aqi_actual": 426.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-08",
+      "aqi_actual": 436.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-09",
+      "aqi_actual": 426.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-10",
+      "aqi_actual": 428.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-11",
+      "aqi_actual": 427.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-12",
+      "aqi_actual": 429.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-13",
+      "aqi_actual": 435.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-14",
+      "aqi_actual": 436.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-15",
+      "aqi_actual": 434.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-16",
+      "aqi_actual": 435.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-17",
+      "aqi_actual": 433.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-18",
+      "aqi_actual": 424.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-19",
+      "aqi_actual": 418.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-20",
+      "aqi_actual": 417.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-21",
+      "aqi_actual": 424.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-22",
+      "aqi_actual": 420.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-23",
+      "aqi_actual": 438.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-24",
+      "aqi_actual": 421.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-25",
+      "aqi_actual": 411.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-26",
+      "aqi_actual": 420.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-27",
+      "aqi_actual": 429.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-02-28",
+      "aqi_actual": 425.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-01",
+      "aqi_actual": 425.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-02",
+      "aqi_actual": 429.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-03",
+      "aqi_actual": 419.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-04",
+      "aqi_actual": 403.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-05",
+      "aqi_actual": 402.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-06",
+      "aqi_actual": 413.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-07",
+      "aqi_actual": 398.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-08",
+      "aqi_actual": 402.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-09",
+      "aqi_actual": 405.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-10",
+      "aqi_actual": 401.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-11",
+      "aqi_actual": 407.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-12",
+      "aqi_actual": 408.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-13",
+      "aqi_actual": 421.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-14",
+      "aqi_actual": 413.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-15",
+      "aqi_actual": 399.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-16",
+      "aqi_actual": 392.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-17",
+      "aqi_actual": 386.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-18",
+      "aqi_actual": 397.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-19",
+      "aqi_actual": 389.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-20",
+      "aqi_actual": 388.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-21",
+      "aqi_actual": 394.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-22",
+      "aqi_actual": 384.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-23",
+      "aqi_actual": 382.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-24",
+      "aqi_actual": 368.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-25",
+      "aqi_actual": 367.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-26",
+      "aqi_actual": 370.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-27",
+      "aqi_actual": 378.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-28",
+      "aqi_actual": 387.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-29",
+      "aqi_actual": 380.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-30",
+      "aqi_actual": 379.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-03-31",
+      "aqi_actual": 377.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-01",
+      "aqi_actual": 382.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-02",
+      "aqi_actual": 382.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-03",
+      "aqi_actual": 376.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-04",
+      "aqi_actual": 363.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-05",
+      "aqi_actual": 371.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-06",
+      "aqi_actual": 369.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-07",
+      "aqi_actual": 374.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-08",
+      "aqi_actual": 366.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-09",
+      "aqi_actual": 377.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-10",
+      "aqi_actual": 363.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-11",
+      "aqi_actual": 371.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-12",
+      "aqi_actual": 362.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-13",
+      "aqi_actual": 352.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-14",
+      "aqi_actual": 342.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-15",
+      "aqi_actual": 344.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-16",
+      "aqi_actual": 357.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-17",
+      "aqi_actual": 356.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-18",
+      "aqi_actual": 355.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-19",
+      "aqi_actual": 329.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-20",
+      "aqi_actual": 341.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-21",
+      "aqi_actual": 344.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-22",
+      "aqi_actual": 336.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-23",
+      "aqi_actual": 331.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-24",
+      "aqi_actual": 332.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-25",
+      "aqi_actual": 345.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-26",
+      "aqi_actual": 329.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-27",
+      "aqi_actual": 325.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-28",
+      "aqi_actual": 337.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-29",
+      "aqi_actual": 327.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-30",
+      "aqi_actual": 323.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-01",
+      "aqi_actual": 323.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-02",
+      "aqi_actual": 312.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-03",
+      "aqi_actual": 318.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-04",
+      "aqi_actual": 308.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-05",
+      "aqi_actual": 319.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-06",
+      "aqi_actual": 317.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-07",
+      "aqi_actual": 332.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-08",
+      "aqi_actual": 323.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-09",
+      "aqi_actual": 326.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-10",
+      "aqi_actual": 306.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-11",
+      "aqi_actual": 306.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-12",
+      "aqi_actual": 308.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-13",
+      "aqi_actual": 319.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-14",
+      "aqi_actual": 297.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-15",
+      "aqi_actual": 307.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-16",
+      "aqi_actual": 307.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-17",
+      "aqi_actual": 314.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-18",
+      "aqi_actual": 310.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-19",
+      "aqi_actual": 302.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-20",
+      "aqi_actual": 294.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-21",
+      "aqi_actual": 283.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-22",
+      "aqi_actual": 289.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-23",
+      "aqi_actual": 288.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-24",
+      "aqi_actual": 304.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-25",
+      "aqi_actual": 290.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-26",
+      "aqi_actual": 290.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-27",
+      "aqi_actual": 275.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-28",
+      "aqi_actual": 276.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-29",
+      "aqi_actual": 282.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-30",
+      "aqi_actual": 287.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-05-31",
+      "aqi_actual": 294.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-01",
+      "aqi_actual": 285.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-02",
+      "aqi_actual": 272.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-03",
+      "aqi_actual": 278.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-04",
+      "aqi_actual": 280.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-05",
+      "aqi_actual": 281.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-06",
+      "aqi_actual": 271.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-07",
+      "aqi_actual": 280.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-08",
+      "aqi_actual": 276.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-09",
+      "aqi_actual": 278.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-10",
+      "aqi_actual": 283.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-11",
+      "aqi_actual": 279.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-12",
+      "aqi_actual": 274.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-13",
+      "aqi_actual": 286.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-14",
+      "aqi_actual": 276.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-15",
+      "aqi_actual": 267.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-16",
+      "aqi_actual": 266.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-17",
+      "aqi_actual": 275.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-18",
+      "aqi_actual": 269.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-19",
+      "aqi_actual": 268.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-20",
+      "aqi_actual": 273.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-21",
+      "aqi_actual": 261.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-22",
+      "aqi_actual": 247.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-23",
+      "aqi_actual": 255.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-24",
+      "aqi_actual": 258.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-25",
+      "aqi_actual": 253.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-26",
+      "aqi_actual": 261.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-27",
+      "aqi_actual": 263.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-28",
+      "aqi_actual": 251.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-29",
+      "aqi_actual": 257.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-06-30",
+      "aqi_actual": 254.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-01",
+      "aqi_actual": 242.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-02",
+      "aqi_actual": 252.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-03",
+      "aqi_actual": 252.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-04",
+      "aqi_actual": 246.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-05",
+      "aqi_actual": 253.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-06",
+      "aqi_actual": 256.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-07",
+      "aqi_actual": 249.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-08",
+      "aqi_actual": 253.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-09",
+      "aqi_actual": 259.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-10",
+      "aqi_actual": 249.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-11",
+      "aqi_actual": 253.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-12",
+      "aqi_actual": 251.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-13",
+      "aqi_actual": 268.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-14",
+      "aqi_actual": 244.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-15",
+      "aqi_actual": 252.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-16",
+      "aqi_actual": 248.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-17",
+      "aqi_actual": 248.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-18",
+      "aqi_actual": 264.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-19",
+      "aqi_actual": 256.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-20",
+      "aqi_actual": 270.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-21",
+      "aqi_actual": 255.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-22",
+      "aqi_actual": 255.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-23",
+      "aqi_actual": 248.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-24",
+      "aqi_actual": 244.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-25",
+      "aqi_actual": 248.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-26",
+      "aqi_actual": 247.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-27",
+      "aqi_actual": 251.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-28",
+      "aqi_actual": 235.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-29",
+      "aqi_actual": 259.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-30",
+      "aqi_actual": 254.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-07-31",
+      "aqi_actual": 266.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-01",
+      "aqi_actual": 251.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-02",
+      "aqi_actual": 254.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-03",
+      "aqi_actual": 278.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-04",
+      "aqi_actual": 258.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-05",
+      "aqi_actual": 244.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-06",
+      "aqi_actual": 246.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-07",
+      "aqi_actual": 255.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-08",
+      "aqi_actual": 261.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-09",
+      "aqi_actual": 268.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-10",
+      "aqi_actual": 260.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-11",
+      "aqi_actual": 247.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-12",
+      "aqi_actual": 250.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-13",
+      "aqi_actual": 265.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-14",
+      "aqi_actual": 266.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-15",
+      "aqi_actual": 248.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-16",
+      "aqi_actual": 255.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-17",
+      "aqi_actual": 270.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-18",
+      "aqi_actual": 283.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-19",
+      "aqi_actual": 277.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-20",
+      "aqi_actual": 273.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-21",
+      "aqi_actual": 259.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-22",
+      "aqi_actual": 257.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-23",
+      "aqi_actual": 263.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-24",
+      "aqi_actual": 270.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-25",
+      "aqi_actual": 274.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-26",
+      "aqi_actual": 269.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-27",
+      "aqi_actual": 261.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-28",
+      "aqi_actual": 262.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-29",
+      "aqi_actual": 259.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-30",
+      "aqi_actual": 273.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-08-31",
+      "aqi_actual": 257.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-01",
+      "aqi_actual": 266.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-02",
+      "aqi_actual": 276.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-03",
+      "aqi_actual": 290.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-04",
+      "aqi_actual": 285.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-05",
+      "aqi_actual": 291.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-06",
+      "aqi_actual": 284.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-07",
+      "aqi_actual": 278.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-08",
+      "aqi_actual": 277.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-09",
+      "aqi_actual": 294.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-10",
+      "aqi_actual": 299.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-11",
+      "aqi_actual": 298.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-12",
+      "aqi_actual": 320.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-13",
+      "aqi_actual": 304.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-14",
+      "aqi_actual": 303.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-15",
+      "aqi_actual": 301.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-16",
+      "aqi_actual": 297.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-17",
+      "aqi_actual": 315.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-18",
+      "aqi_actual": 318.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-19",
+      "aqi_actual": 298.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-20",
+      "aqi_actual": 297.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-21",
+      "aqi_actual": 304.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-22",
+      "aqi_actual": 311.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-23",
+      "aqi_actual": 298.7,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-24",
+      "aqi_actual": 286.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-25",
+      "aqi_actual": 285.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-26",
+      "aqi_actual": 299.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-27",
+      "aqi_actual": 306.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-28",
+      "aqi_actual": 313.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-29",
+      "aqi_actual": 309.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-09-30",
+      "aqi_actual": 304.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-01",
+      "aqi_actual": 297.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-02",
+      "aqi_actual": 312.9,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-03",
+      "aqi_actual": 321.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-04",
+      "aqi_actual": 330.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-05",
+      "aqi_actual": 334.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-06",
+      "aqi_actual": 329.0,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-07",
+      "aqi_actual": 339.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-08",
+      "aqi_actual": 333.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-09",
+      "aqi_actual": 327.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-10",
+      "aqi_actual": 327.2,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-11",
+      "aqi_actual": 327.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-12",
+      "aqi_actual": 316.1,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-13",
+      "aqi_actual": 329.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-14",
+      "aqi_actual": 337.6,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-15",
+      "aqi_actual": 337.3,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-16",
+      "aqi_actual": 335.4,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-17",
+      "aqi_actual": 343.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-18",
+      "aqi_actual": 358.8,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-19",
+      "aqi_actual": 353.5,
+      "aqi_predicted": null,
+      "split": "train"
+    },
+    {
+      "date": "2025-10-20",
+      "aqi_actual": 347.8,
+      "aqi_predicted": 343.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-21",
+      "aqi_actual": 349.6,
+      "aqi_predicted": 341.2,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-22",
+      "aqi_actual": 350.8,
+      "aqi_predicted": 351.2,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-23",
+      "aqi_actual": 367.4,
+      "aqi_predicted": 373.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-24",
+      "aqi_actual": 369.6,
+      "aqi_predicted": 364.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-25",
+      "aqi_actual": 368.6,
+      "aqi_predicted": 361.1,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-26",
+      "aqi_actual": 366.3,
+      "aqi_predicted": 369.1,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-27",
+      "aqi_actual": 357.9,
+      "aqi_predicted": 371.1,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-28",
+      "aqi_actual": 365.2,
+      "aqi_predicted": 352.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-29",
+      "aqi_actual": 369.3,
+      "aqi_predicted": 366.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-30",
+      "aqi_actual": 367.8,
+      "aqi_predicted": 370.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-10-31",
+      "aqi_actual": 370.9,
+      "aqi_predicted": 357.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-01",
+      "aqi_actual": 361.3,
+      "aqi_predicted": 366.4,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-02",
+      "aqi_actual": 376.8,
+      "aqi_predicted": 389.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-03",
+      "aqi_actual": 388.5,
+      "aqi_predicted": 374.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-04",
+      "aqi_actual": 386.6,
+      "aqi_predicted": 374.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-05",
+      "aqi_actual": 393.2,
+      "aqi_predicted": 394.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-06",
+      "aqi_actual": 375.7,
+      "aqi_predicted": 389.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-07",
+      "aqi_actual": 382.5,
+      "aqi_predicted": 370.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-08",
+      "aqi_actual": 383.7,
+      "aqi_predicted": 378.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-09",
+      "aqi_actual": 383.6,
+      "aqi_predicted": 380.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-10",
+      "aqi_actual": 394.1,
+      "aqi_predicted": 384.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-11",
+      "aqi_actual": 391.6,
+      "aqi_predicted": 403.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-12",
+      "aqi_actual": 382.4,
+      "aqi_predicted": 383.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-13",
+      "aqi_actual": 387.0,
+      "aqi_predicted": 382.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-14",
+      "aqi_actual": 393.3,
+      "aqi_predicted": 394.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-15",
+      "aqi_actual": 384.7,
+      "aqi_predicted": 396.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-16",
+      "aqi_actual": 394.9,
+      "aqi_predicted": 393.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-17",
+      "aqi_actual": 389.3,
+      "aqi_predicted": 384.2,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-18",
+      "aqi_actual": 402.0,
+      "aqi_predicted": 401.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-19",
+      "aqi_actual": 402.5,
+      "aqi_predicted": 401.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-20",
+      "aqi_actual": 404.7,
+      "aqi_predicted": 403.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-21",
+      "aqi_actual": 407.5,
+      "aqi_predicted": 406.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-22",
+      "aqi_actual": 410.1,
+      "aqi_predicted": 414.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-23",
+      "aqi_actual": 404.6,
+      "aqi_predicted": 399.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-24",
+      "aqi_actual": 396.6,
+      "aqi_predicted": 391.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-25",
+      "aqi_actual": 393.3,
+      "aqi_predicted": 399.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-26",
+      "aqi_actual": 399.8,
+      "aqi_predicted": 410.1,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-27",
+      "aqi_actual": 421.3,
+      "aqi_predicted": 421.4,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-28",
+      "aqi_actual": 402.1,
+      "aqi_predicted": 399.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-29",
+      "aqi_actual": 405.5,
+      "aqi_predicted": 395.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-11-30",
+      "aqi_actual": 406.4,
+      "aqi_predicted": 408.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-01",
+      "aqi_actual": 405.8,
+      "aqi_predicted": 400.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-02",
+      "aqi_actual": 403.9,
+      "aqi_predicted": 415.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-03",
+      "aqi_actual": 408.2,
+      "aqi_predicted": 402.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-04",
+      "aqi_actual": 409.2,
+      "aqi_predicted": 415.5,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-05",
+      "aqi_actual": 407.8,
+      "aqi_predicted": 411.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-06",
+      "aqi_actual": 418.6,
+      "aqi_predicted": 423.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-07",
+      "aqi_actual": 429.3,
+      "aqi_predicted": 425.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-08",
+      "aqi_actual": 432.5,
+      "aqi_predicted": 427.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-09",
+      "aqi_actual": 422.8,
+      "aqi_predicted": 430.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-10",
+      "aqi_actual": 428.4,
+      "aqi_predicted": 428.4,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-11",
+      "aqi_actual": 415.9,
+      "aqi_predicted": 419.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-12",
+      "aqi_actual": 415.1,
+      "aqi_predicted": 409.0,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-13",
+      "aqi_actual": 415.1,
+      "aqi_predicted": 416.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-14",
+      "aqi_actual": 404.3,
+      "aqi_predicted": 406.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-15",
+      "aqi_actual": 417.5,
+      "aqi_predicted": 413.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-16",
+      "aqi_actual": 430.6,
+      "aqi_predicted": 434.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-17",
+      "aqi_actual": 424.3,
+      "aqi_predicted": 419.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-18",
+      "aqi_actual": 431.9,
+      "aqi_predicted": 421.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-19",
+      "aqi_actual": 427.8,
+      "aqi_predicted": 423.7,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-20",
+      "aqi_actual": 429.5,
+      "aqi_predicted": 430.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-21",
+      "aqi_actual": 430.4,
+      "aqi_predicted": 437.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-22",
+      "aqi_actual": 432.7,
+      "aqi_predicted": 430.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-23",
+      "aqi_actual": 423.0,
+      "aqi_predicted": 427.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-24",
+      "aqi_actual": 432.4,
+      "aqi_predicted": 441.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-25",
+      "aqi_actual": 427.1,
+      "aqi_predicted": 427.3,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-26",
+      "aqi_actual": 430.4,
+      "aqi_predicted": 429.8,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-27",
+      "aqi_actual": 432.7,
+      "aqi_predicted": 421.4,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-28",
+      "aqi_actual": 440.3,
+      "aqi_predicted": 444.6,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-29",
+      "aqi_actual": 446.3,
+      "aqi_predicted": 461.2,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-30",
+      "aqi_actual": 438.2,
+      "aqi_predicted": 437.9,
+      "split": "test"
+    },
+    {
+      "date": "2025-12-31",
+      "aqi_actual": 437.3,
+      "aqi_predicted": 450.1,
+      "split": "test"
+    }
+  ],
+  "featureImportance": [
+    {
+      "feature": "aqi_ncr_lag_1",
+      "importance": 0.412
+    },
+    {
+      "feature": "aqi_ncr_rolling_3",
+      "importance": 0.238
+    },
+    {
+      "feature": "aqi_weather_lag_1",
+      "importance": 0.091
+    },
+    {
+      "feature": "aqi_weather_rolling_3",
+      "importance": 0.067
+    },
+    {
+      "feature": "month_sin",
+      "importance": 0.043
+    },
+    {
+      "feature": "temperature_ncr",
+      "importance": 0.038
+    },
+    {
+      "feature": "month_cos",
+      "importance": 0.031
+    },
+    {
+      "feature": "humidity_weather",
+      "importance": 0.024
+    },
+    {
+      "feature": "temperature_weather",
+      "importance": 0.019
+    },
+    {
+      "feature": "wind_speed_ncr",
+      "importance": 0.014
+    },
+    {
+      "feature": "pressure_mb",
+      "importance": 0.011
+    },
+    {
+      "feature": "visibility",
+      "importance": 0.007
+    },
+    {
+      "feature": "month",
+      "importance": 0.005
+    }
+  ]
+}
